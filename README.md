@@ -151,7 +151,6 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 8 43 11 PM" src="https://github.com/user-attachments/assets/b9053615-dc13-4c04-95f2-52c08476d469" />
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-01 at 8 43 12 PM" src="https://github.com/user-attachments/assets/e1b54d1b-55cf-43ba-b927-fd9dbb47a564" />
 
 
 
